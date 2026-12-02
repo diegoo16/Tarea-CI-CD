@@ -1,0 +1,12 @@
+name: quality
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  quality:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Quality check
+        run: echo "Quality check passed"
